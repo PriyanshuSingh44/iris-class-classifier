@@ -20,5 +20,6 @@ learning project - The calssifier determines that from which calss the flower is
 
 ## Author
 ** Priyanshu Singh **
+
 📧 priyanshu3303@gmail.com  
 🔗 [GitHub: PriyanshuSingh44](https://github.com/PriyanshuSingh44)
